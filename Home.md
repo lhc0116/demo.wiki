@@ -1,0 +1,2 @@
+Welcome to the demo wiki!
+https://signin.aliyun.com/1020363954952414.onaliyun.com/login.htm?callback=https%3A%2F%2Facm.console.aliyun.com%2Fdiamond-ops%2Fstatic%2Facm.html%23%2FconfigurationManagement%3FserverId%3Dpublic%26group%3DVEGA_NIGHTLY%26dataId%3D%26namespace%3Db49c0b6b-0b4e-4c51-b8f5-0dfbdcabaf24%26appName%3D
